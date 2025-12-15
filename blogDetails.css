@@ -1,0 +1,55 @@
+.blog-details {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Title */
+.blog-details h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Meta */
+.blog-info {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* Content */
+.blog-text {
+  font-size: 16px;
+  line-height: 1.8;
+  opacity: 0.95;
+}
+
+/* Buttons */
+.blog-actions {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.blog-btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+/* Light mode */
+body.light .blog-info {
+  color: #475569;
+}

@@ -1,0 +1,38 @@
+.footer {
+  margin-top: 60px;
+  padding: 30px 20px;
+  border-top: 1px solid #1e293b;
+  text-align: center;
+}
+
+.footer-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.footer-text {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: inherit;
+  opacity: 0.85;
+}
+
+.footer-links a:hover {
+  color: #38bdf8;
+  opacity: 1;
+}
